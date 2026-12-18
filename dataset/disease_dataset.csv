@@ -1,0 +1,25 @@
+text,disease
+"Runny nose, sneezing and sore throat",Common cold
+"Nasal congestion, sneezing and mild cough",Common cold
+"Sneezing with a runny nose and throat irritation",Common cold
+"Blocked nose and repeated sneezing",Common cold
+"Mild cough, runny nose and nasal congestion",Common cold
+"Sore throat with sneezing and watery nasal discharge",Common cold
+"Fever, body aches, fatigue and cough",Influenza-like illness
+"Fever with chills, headache and muscle aches",Influenza-like illness
+"Sudden tiredness, fever and a dry cough",Influenza-like illness
+"Body aches, chills and cough with fever",Influenza-like illness
+"Fatigue, headache, fever and muscle pain",Influenza-like illness
+"Fever and cough accompanied by muscle soreness",Influenza-like illness
+"High blood sugar and frequent urination",Diabetes-related
+"Increased thirst, frequent urination and fatigue",Diabetes-related
+"Blood glucose readings are elevated and thirst is increased",Diabetes-related
+"Frequent urination with increased thirst",Diabetes-related
+"Elevated glucose level and unusual tiredness",Diabetes-related
+"High glucose readings with persistent thirst",Diabetes-related
+"Wheezing, chest tightness and shortness of breath",Asthma-related
+"Recurrent wheezing and difficulty breathing",Asthma-related
+"Chest tightness with wheezing episodes",Asthma-related
+"Shortness of breath and wheezing are reported",Asthma-related
+"Breathing difficulty with recurring wheeze",Asthma-related
+"Wheezing and chest discomfort during an episode",Asthma-related
